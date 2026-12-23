@@ -71,29 +71,7 @@ export interface CourseItem {
 }
 
 export const COURSES: CourseItem[] = [
-  {
-    id: 'foundation',
-    category: 'foundation',
-    title: 'Class IX–X Foundation',
-    shortTitle: 'Class IX–X Foundation',
-    tag: 'Class IX – X',
-    suitableFor: 'Suitable for: Class IX & X Students',
-    summary:
-      'Strong Science & Mathematics fundamentals with early JEE/NEET orientation, NTSE, and Olympiad preparation.',
-    detailSummary:
-      'Designed to build rock-solid Science and Mathematics fundamentals early while introducing analytical thinking for future competitive exams.',
-    subjects: ['Science', 'Mathematics', 'NTSE & Olympiads'],
-    homePills: ['Science & Maths', 'Olympiads'],
-    highlights: [
-      'Strong Science and Mathematics fundamentals',
-      'Early JEE and NEET orientation',
-      'NTSE and Olympiad preparation',
-      'Regular tests and individual feedback',
-    ],
-    demoCourseParam: 'Class IX-X Foundation',
-    image: IMAGES.courseFoundation,
-    alt: 'Class IX-X Foundation Coaching',
-  },
+ 
   {
     id: 'science',
     category: 'science',
