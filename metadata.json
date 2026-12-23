@@ -1,0 +1,6 @@
+{
+  "name": "Cube Tutorials",
+  "description": "100% offline classroom coaching for Class IX–XII Science, JEE, NEET, and GUJCET in South Bopal, Ahmedabad since 2009.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

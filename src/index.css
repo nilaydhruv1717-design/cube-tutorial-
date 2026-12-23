@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #101C35;
+  --color-navy-secondary: #172A4A;
+  --color-navy-deep: #0B1426;
+  --color-page: #F6F8FC;
+  --color-light-blue: #EAF0FA;
+  --color-orange: #FF7628;
+  --color-orange-hover: #E86217;
+  --color-whatsapp: #25D366;
+  --color-whatsapp-hover: #1EBE5A;
+  --color-ink: #263247;
+  --color-muted: #6B7280;
+  --color-subtle: #E2E8F0;
+
+  --font-heading: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --shadow-card: 0 4px 12px rgba(16, 28, 53, 0.05);
+  --shadow-elevated: 0 10px 30px rgba(16, 28, 53, 0.08);
+  --shadow-hero: 0 20px 45px rgba(16, 28, 53, 0.14);
+  --shadow-orange: 0 8px 24px rgba(255, 118, 40, 0.28);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--color-ink);
+    background-color: var(--color-page);
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+@keyframes whatsappPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.52);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+.whatsapp-pulse {
+  animation: whatsappPulse 2.6s infinite;
+}
+
+.reveal-base {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .whatsapp-pulse {
+    animation: none;
+  }
+  .reveal-base {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

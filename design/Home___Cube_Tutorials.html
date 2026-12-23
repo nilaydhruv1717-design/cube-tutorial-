@@ -1,0 +1,2731 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cube Tutorials | JEE, NEET, GUJCET &amp; Science Coaching in South Bopal, Ahmedabad</title>
+  <meta name="description" content="Cube Tutorials, established in 2009 by Mr. Amit Shah in South Bopal, Ahmedabad, offers 100% offline classroom coaching for Class IX–XII Science, JEE, NEET, and GUJCET in small batches of 25–27 students.">
+  <meta property="og:title" content="Cube Tutorials — Build Your Future. Master Your Goals.">
+  <meta property="og:description" content="100% offline coaching in South Bopal, Ahmedabad since 2009. Small batches of 25–27 students for JEE, NEET, GUJCET, and Class IX–XII Science.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cubetutorials.com/">
+  <link rel="canonical" href="https://cubetutorials.com/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Stylesheets -->
+  <style data-stitch-original-href="9f9ce8c03137230c===css/style.css">/* ==========================================================================
+   CUBE TUTORIALS — DESIGN SYSTEM & CORE STYLESHEET
+   Premium Modern Education | South Bopal, Ahmedabad
+   ========================================================================== */
+
+:root {
+  /* Brand Palette */
+  --navy-primary: #101C35;
+  --navy-secondary: #172A4A;
+  --navy-deep: #0B1426;
+  --white: #FFFFFF;
+  --bg-page: #F6F8FC;
+  --bg-light-blue: #EAF0FA;
+  --accent-orange: #FF7628;
+  --accent-orange-hover: #E86217;
+  --accent-orange-soft: rgba(255, 118, 40, 0.12);
+  --whatsapp-green: #25D366;
+  --whatsapp-green-hover: #1EBE5A;
+
+  /* Typography Colors */
+  --text-main: #263247;
+  --text-muted: #6B7280;
+  --text-light: #94A3B8;
+
+  /* Borders & Surfaces */
+  --border-subtle: #E2E8F0;
+  --border-light: rgba(255, 255, 255, 0.12);
+  --surface-card: #FFFFFF;
+
+  /* Elevation & Shadows */
+  --shadow-xs: 0 1px 2px rgba(16, 28, 53, 0.05);
+  --shadow-sm: 0 4px 12px rgba(16, 28, 53, 0.05);
+  --shadow-md: 0 10px 30px rgba(16, 28, 53, 0.08);
+  --shadow-lg: 0 20px 45px rgba(16, 28, 53, 0.12);
+  --shadow-orange: 0 8px 24px rgba(255, 118, 40, 0.28);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Typography */
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Layout */
+  --container-max: 1220px;
+  --nav-height: 76px;
+  --transition-base: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-main);
+  background-color: var(--bg-page);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-base), background-color var(--transition-base), transform var(--transition-base);
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--navy-primary);
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+}
+
+/* Layout Utilities */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 88px 0;
+}
+
+.section-sm {
+  padding: 56px 0;
+}
+
+.bg-white { background-color: var(--white); }
+.bg-page { background-color: var(--bg-page); }
+.bg-light-blue { background-color: var(--bg-light-blue); }
+.bg-navy {
+  background: linear-gradient(135deg, var(--navy-primary) 0%, var(--navy-secondary) 100%);
+  color: var(--white);
+}
+.bg-navy h1, .bg-navy h2, .bg-navy h3, .bg-navy h4 {
+  color: var(--white);
+}
+
+.text-center { text-align: center; }
+.text-muted { color: var(--text-muted); }
+.text-orange { color: var(--accent-orange); }
+
+/* Section Headers */
+.section-header {
+  max-width: 680px;
+  margin-bottom: 48px;
+}
+
+.section-header.centered {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent-orange);
+  background-color: var(--accent-orange-soft);
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  margin-bottom: 14px;
+}
+
+.bg-navy .eyebrow {
+  background-color: rgba(255, 118, 40, 0.18);
+  color: #FF9457;
+}
+
+.section-title {
+  font-size: clamp(1.85rem, 3.2vw, 2.65rem);
+  margin-bottom: 14px;
+}
+
+.section-subtitle {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.bg-navy .section-subtitle {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 13px 26px;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-base);
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background-color: var(--accent-orange);
+  color: var(--white);
+  box-shadow: var(--shadow-orange);
+}
+
+.btn-primary:hover {
+  background-color: var(--accent-orange-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(255, 118, 40, 0.36);
+}
+
+.btn-secondary {
+  background-color: var(--navy-primary);
+  color: var(--white);
+}
+
+.btn-secondary:hover {
+  background-color: var(--navy-secondary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--navy-primary);
+  border: 1.5px solid var(--border-subtle);
+}
+
+.btn-outline:hover {
+  border-color: var(--navy-primary);
+  background-color: var(--bg-light-blue);
+}
+
+.btn-outline-light {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+}
+
+.btn-outline-light:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+  border-color: var(--white);
+}
+
+.btn-whatsapp {
+  background-color: var(--whatsapp-green);
+  color: var(--white);
+}
+
+.btn-whatsapp:hover {
+  background-color: var(--whatsapp-green-hover);
+  transform: translateY(-2px);
+}
+
+.btn-sm {
+  padding: 9px 18px;
+  font-size: 0.875rem;
+}
+
+.btn-lg {
+  padding: 15px 32px;
+  font-size: 1rem;
+}
+
+/* Top Utility Bar */
+.top-bar {
+  background-color: var(--navy-deep);
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.82rem;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.top-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.top-bar-info {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.top-bar-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.top-bar-item i {
+  color: var(--accent-orange);
+  font-size: 0.8rem;
+}
+
+.top-bar-item a:hover {
+  color: var(--white);
+}
+
+/* Sticky Navigation */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: box-shadow var(--transition-base);
+}
+
+.site-header.scrolled {
+  box-shadow: var(--shadow-md);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--nav-height);
+  gap: 20px;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--navy-primary) 0%, var(--navy-secondary) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-xs);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.12rem;
+  color: var(--navy-primary);
+  letter-spacing: -0.02em;
+}
+
+.brand-tagline {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.brand-logo-badge {
+  display: inline-flex;
+  align-items: center;
+  background-color: #0D1627;
+  padding: 6px 14px;
+  border-radius: 10px;
+  box-shadow: var(--shadow-xs);
+}
+
+.brand-logo-img {
+  height: 36px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.site-footer .brand-logo-badge {
+  padding: 0;
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.site-footer .brand-logo-img {
+  height: 44px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-link {
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-main);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  position: relative;
+}
+
+.nav-link:hover {
+  color: var(--navy-primary);
+  background-color: var(--bg-light-blue);
+}
+
+.nav-link.active {
+  color: var(--accent-orange);
+  background-color: var(--accent-orange-soft);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.hamburger-btn {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-light-blue);
+  color: var(--navy-primary);
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+}
+
+/* Mobile Nav Drawer */
+.mobile-nav {
+  display: none;
+  position: fixed;
+  inset: 0;
+  top: var(--nav-height);
+  background-color: var(--white);
+  z-index: 890;
+  padding: 24px;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.mobile-nav.open {
+  display: flex;
+}
+
+.mobile-nav .nav-link {
+  font-size: 1.05rem;
+  padding: 13px 16px;
+  width: 100%;
+}
+
+.mobile-nav-cta {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  background: linear-gradient(135deg, var(--navy-primary) 0%, var(--navy-secondary) 60%, #1E355C 100%);
+  color: var(--white);
+  padding: 72px 0 88px;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  right: -120px;
+  width: 480px;
+  height: 480px;
+  background: radial-gradient(circle, rgba(255, 118, 40, 0.16) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 7px 15px;
+  border-radius: var(--radius-full);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #FFD1B5;
+  margin-bottom: 20px;
+}
+
+.hero-title {
+  color: var(--white);
+  font-size: clamp(2.3rem, 4.4vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.12;
+  margin-bottom: 20px;
+}
+
+.hero-title span {
+  color: var(--accent-orange);
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.84);
+  margin-bottom: 32px;
+  max-width: 560px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 36px;
+}
+
+.hero-trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.hero-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.88);
+  font-weight: 500;
+}
+
+.hero-trust-item i {
+  color: var(--accent-orange);
+}
+
+.hero-media {
+  position: relative;
+}
+
+.hero-image-card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.hero-image-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.hero-floating-card {
+  position: absolute;
+  bottom: -20px;
+  left: -20px;
+  background-color: var(--white);
+  color: var(--navy-primary);
+  padding: 16px 20px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 290px;
+}
+
+.hero-floating-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background-color: var(--accent-orange-soft);
+  color: var(--accent-orange);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.hero-floating-card strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+}
+
+.hero-floating-card span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Page Banner (Inner Pages) */
+.page-banner {
+  background: linear-gradient(135deg, var(--navy-primary) 0%, var(--navy-secondary) 100%);
+  color: var(--white);
+  padding: 64px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.page-banner::after {
+  content: '';
+  position: absolute;
+  right: -80px;
+  bottom: -80px;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 118, 40, 0.16) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 14px;
+}
+
+.breadcrumb a:hover {
+  color: var(--white);
+}
+
+.page-banner h1 {
+  color: var(--white);
+  font-size: clamp(2rem, 3.6vw, 2.85rem);
+  margin-bottom: 12px;
+}
+
+.page-banner p {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.82);
+  max-width: 640px;
+}
+
+/* Stats Strip */
+.stats-strip {
+  margin-top: -40px;
+  position: relative;
+  z-index: 10;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background-color: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 26px 24px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.stat-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-light-blue);
+  color: var(--navy-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.stat-value {
+  font-family: var(--font-heading);
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--navy-primary);
+  line-height: 1.15;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Cards & Grids */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background-color: var(--surface-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.card-body {
+  padding: 26px;
+}
+
+/* Split Editorial Section */
+.split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.editorial-image-wrap {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.editorial-image-wrap img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.check-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 22px 0 28px;
+}
+
+.check-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  font-size: 0.96rem;
+}
+
+.check-list li i {
+  color: var(--accent-orange);
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+/* Course Cards */
+.course-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.course-media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: var(--navy-secondary);
+}
+
+.course-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.course-card:hover .course-media img {
+  transform: scale(1.04);
+}
+
+.course-tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background-color: var(--navy-primary);
+  color: var(--white);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+}
+
+.course-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.course-title {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+.course-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background-color: var(--bg-light-blue);
+  color: var(--navy-primary);
+  padding: 5px 11px;
+  border-radius: var(--radius-full);
+}
+
+.course-fee-note {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  background-color: var(--bg-page);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--accent-orange);
+  margin: auto 0 18px;
+}
+
+.course-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.course-actions .btn {
+  flex: 1;
+}
+
+/* Filter Pills */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 36px;
+  justify-content: center;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.88rem;
+  background-color: var(--white);
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+  transition: all var(--transition-base);
+}
+
+.filter-btn:hover {
+  border-color: var(--navy-primary);
+  color: var(--navy-primary);
+}
+
+.filter-btn.active {
+  background-color: var(--navy-primary);
+  color: var(--white);
+  border-color: var(--navy-primary);
+}
+
+/* Feature / Icon Cards */
+.feature-card {
+  padding: 28px;
+}
+
+.feature-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-light-blue);
+  color: var(--navy-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  margin-bottom: 18px;
+  transition: background-color var(--transition-base), color var(--transition-base);
+}
+
+.feature-card:hover .feature-icon {
+  background-color: var(--accent-orange);
+  color: var(--white);
+}
+
+.feature-card h3 {
+  font-size: 1.12rem;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+}
+
+/* Faculty Cards */
+.faculty-card {
+  padding: 28px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.faculty-avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--navy-primary) 0%, var(--navy-secondary) 100%);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 1.65rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+  border: 3px solid var(--bg-light-blue);
+  box-shadow: var(--shadow-sm);
+}
+
+.faculty-subject {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-orange);
+  background-color: var(--accent-orange-soft);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  margin-bottom: 10px;
+}
+
+.faculty-name {
+  font-size: 1.18rem;
+  margin-bottom: 4px;
+}
+
+.faculty-role {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--navy-secondary);
+  margin-bottom: 10px;
+}
+
+.faculty-meta {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+/* Testimonials */
+.testimonial-slider-wrap {
+  position: relative;
+}
+
+.testimonial-card {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.stars {
+  color: #F59E0B;
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+  display: flex;
+  gap: 4px;
+}
+
+.testimonial-quote {
+  font-size: 0.98rem;
+  color: var(--text-main);
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.author-badge {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: var(--bg-light-blue);
+  color: var(--navy-primary);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.author-name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--navy-primary);
+}
+
+.author-source {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* FAQ Accordion */
+.faq-list {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.faq-item {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: box-shadow var(--transition-base);
+}
+
+.faq-item.open {
+  box-shadow: var(--shadow-sm);
+  border-color: #CBD5E1;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--navy-primary);
+}
+
+.faq-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--bg-light-blue);
+  color: var(--navy-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  transition: transform var(--transition-base), background-color var(--transition-base);
+  flex-shrink: 0;
+}
+
+.faq-item.open .faq-icon {
+  transform: rotate(45deg);
+  background-color: var(--accent-orange);
+  color: var(--white);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.32s ease;
+}
+
+.faq-answer-inner {
+  padding: 0 24px 20px;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* Forms */
+.form-card {
+  background-color: var(--white);
+  border-radius: var(--radius-xl);
+  padding: 36px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-subtle);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.form-group.full {
+  grid-column: 1 / -1;
+}
+
+.form-label {
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--navy-primary);
+}
+
+.form-label .req {
+  color: var(--accent-orange);
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-subtle);
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-size: 0.95rem;
+  transition: border-color var(--transition-base), background-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--navy-primary);
+  background-color: var(--white);
+  box-shadow: 0 0 0 3px rgba(16, 28, 53, 0.08);
+}
+
+.form-control.error {
+  border-color: #DC2626;
+  background-color: #FEF2F2;
+}
+
+.error-msg {
+  font-size: 0.8rem;
+  color: #DC2626;
+  display: none;
+}
+
+.error-msg.visible {
+  display: block;
+}
+
+.form-feedback {
+  margin-top: 18px;
+  padding: 16px 20px;
+  border-radius: var(--radius-md);
+  font-size: 0.94rem;
+  display: none;
+}
+
+.form-feedback.success {
+  display: block;
+  background-color: #ECFDF5;
+  border: 1px solid #A7F3D0;
+  color: #065F46;
+}
+
+.form-feedback.info {
+  display: block;
+  background-color: var(--bg-light-blue);
+  border: 1px solid #BFDBFE;
+  color: var(--navy-primary);
+}
+
+/* Gallery & Lightbox */
+.gallery-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  cursor: pointer;
+  background-color: var(--navy-secondary);
+  aspect-ratio: 4 / 3;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(16, 28, 53, 0.85) 0%, transparent 55%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 18px;
+  color: var(--white);
+}
+
+.gallery-badge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  background-color: rgba(255, 118, 40, 0.9);
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  margin-bottom: 6px;
+}
+
+.gallery-caption {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.98rem;
+}
+
+.gallery-placeholder-note {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background-color: rgba(11, 20, 38, 0.92);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox-content {
+  position: relative;
+  max-width: 920px;
+  width: 100%;
+  background-color: var(--navy-primary);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.lightbox-content img {
+  width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+  background-color: #080E1B;
+}
+
+.lightbox-caption {
+  padding: 16px 22px;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(16, 28, 53, 0.85);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+}
+
+/* Map Container */
+.map-frame {
+  width: 100%;
+  height: 360px;
+  border: 0;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+/* CTA Banner */
+.cta-banner {
+  background: linear-gradient(135deg, var(--navy-primary) 0%, #1F3963 100%);
+  color: var(--white);
+  border-radius: var(--radius-xl);
+  padding: 56px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-banner h2 {
+  color: var(--white);
+  font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+  margin-bottom: 10px;
+}
+
+.cta-banner p {
+  color: rgba(255, 255, 255, 0.82);
+  max-width: 560px;
+}
+
+.cta-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--navy-deep);
+  color: rgba(255, 255, 255, 0.78);
+  padding: 72px 0 28px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.85fr 0.95fr 1.25fr;
+  gap: 40px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-brand p {
+  font-size: 0.92rem;
+  margin: 16px 0 20px;
+  line-height: 1.65;
+}
+
+.footer-heading {
+  color: var(--white);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.92rem;
+}
+
+.footer-links a:hover {
+  color: var(--accent-orange);
+  padding-left: 4px;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+.footer-contact-item i {
+  color: var(--accent-orange);
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.footer-bottom {
+  padding-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.footer-legal {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-legal a:hover {
+  color: var(--white);
+}
+
+/* Floating WhatsApp & Back to Top */
+.whatsapp-float {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 950;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background-color: var(--whatsapp-green);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.42);
+}
+
+.whatsapp-float:hover {
+  background-color: var(--whatsapp-green-hover);
+  transform: scale(1.06);
+}
+
+.whatsapp-tooltip {
+  position: absolute;
+  right: 70px;
+  background-color: var(--navy-primary);
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(6px);
+  transition: all var(--transition-base);
+  box-shadow: var(--shadow-sm);
+}
+
+.whatsapp-float:hover .whatsapp-tooltip {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.back-to-top {
+  position: fixed;
+  right: 29px;
+  bottom: 94px;
+  z-index: 940;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: var(--navy-primary);
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: all var(--transition-base);
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background-color: var(--accent-orange);
+}
+
+/* Legal / Info Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1150;
+  background-color: rgba(11, 20, 38, 0.72);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-backdrop.open {
+  display: flex;
+}
+
+.modal-dialog {
+  background-color: var(--white);
+  border-radius: var(--radius-lg);
+  max-width: 620px;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 32px;
+  position: relative;
+  box-shadow: var(--shadow-lg);
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: var(--bg-light-blue);
+  color: var(--navy-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+</style>
+  <style data-stitch-original-href="63be63169f134f75===css/responsive.css">/* ==========================================================================
+   CUBE TUTORIALS — RESPONSIVE BREAKPOINTS (1440px, 1024px, 768px, 425px, 375px)
+   ========================================================================== */
+
+@media (max-width: 1140px) {
+  .nav-links {
+    gap: 2px;
+  }
+  .nav-link {
+    padding: 8px 9px;
+    font-size: 0.85rem;
+  }
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-grid {
+    grid-template-columns: 1.2fr 1fr 1fr 1.2fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 960px) {
+  .nav-links,
+  .nav-actions .btn {
+    display: none;
+  }
+  .hamburger-btn {
+    display: inline-flex;
+  }
+  .hero-grid,
+  .split-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .hero-floating-card {
+    position: static;
+    margin-top: 16px;
+    max-width: 100%;
+  }
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .cta-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 40px 32px;
+  }
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 64px 0;
+  }
+  .top-bar {
+    display: none;
+  }
+  .hero {
+    padding: 48px 0 68px;
+  }
+  .stats-strip {
+    margin-top: -28px;
+  }
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-card {
+    padding: 24px;
+  }
+  .course-actions {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .hero-actions .btn {
+    width: 100%;
+  }
+  .cta-banner {
+    padding: 32px 22px;
+  }
+  .cta-banner-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+  .cta-banner-actions .btn {
+    width: 100%;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .whatsapp-float {
+    right: 16px;
+    bottom: 16px;
+    width: 52px;
+    height: 52px;
+    font-size: 1.55rem;
+  }
+  .back-to-top {
+    right: 20px;
+    bottom: 78px;
+    width: 42px;
+    height: 42px;
+  }
+  .whatsapp-tooltip {
+    display: none;
+  }
+}
+</style>
+  <style data-stitch-original-href="85c41f96bd48a06e===css/animations.css">/* ==========================================================================
+   CUBE TUTORIALS — SUBTLE ENTRANCE & INTERACTION ANIMATIONS
+   Respects prefers-reduced-motion
+   ========================================================================== */
+
+@keyframes whatsappPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.52);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(37, 211, 102, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+.whatsapp-float {
+  animation: whatsappPulse 2.6s infinite;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 2.5px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #FFFFFF;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+
+  <!-- Local Business Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Cube Tutorials",
+    "url": "https://cubetutorials.com/",
+    "foundingDate": "2009",
+    "founder": {
+      "@type": "Person",
+      "name": "Mr. Amit Shah"
+    },
+    "telephone": "+917600010106",
+    "email": "cubeeducation@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "202 Sun South Trade, Opposite Bopal Police Station, South Bopal",
+      "addressLocality": "Ahmedabad",
+      "addressRegion": "Gujarat",
+      "postalCode": "380058",
+      "addressCountry": "IN"
+    },
+    "openingHours": [
+      "Mo-Sa 12:00-20:00",
+      "Su 10:00-14:00"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-info">
+        <span class="top-bar-item"><i class="fa-solid fa-location-dot"></i> 202 Sun South Trade, South Bopal, Ahmedabad</span>
+        <span class="top-bar-item"><i class="fa-regular fa-clock"></i> Mon–Sat: 12 PM – 8 PM | Sun: 10 AM – 2 PM</span>
+      </div>
+      <div class="top-bar-info">
+        <a href="tel:+917600010106" class="top-bar-item"><i class="fa-solid fa-phone"></i> +91 76000 10106</a>
+        <a href="mailto:cubeeducation@gmail.com" class="top-bar-item"><i class="fa-solid fa-envelope"></i> cubeeducation@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="Cube Tutorials Home">
+        <span class="brand-logo-badge">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAHofPRzXFAU7w5ml0lZOUVOt7WRjUs6AhyH5VscmxBYlGyORvEZsao99fL7xiFxnS8R0OU89qKj11hW1hm2Ac5x3jmzn5QbEMfn87h8PKgUiWuukletUfn1QerU0kaAFfn8rYTCI0X3d5hamhIetd1JZoNliSu7ky2qnsBsfx8GDhVABixIP3kqyR97BzOut-sK7xubFILrMcOURwyapT9M5WY5fwe91Khn2HEqDa4dMyz_VmVc1LD5tY" alt="Cube Tutorials Logo" class="brand-logo-img" data-stitch-original-src="bd194714e0d97ea3===uploads/image-88120c.png">
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="faculty.html" class="nav-link">Faculty</a>
+        <a href="results.html" class="nav-link">Results</a>
+        <a href="why-cube.html" class="nav-link">Why Cube</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="demo-class.html" class="btn btn-primary btn-sm">Book Free Demo</a>
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+    <a href="index.html" class="nav-link active">Home</a>
+    <a href="about.html" class="nav-link">About Us</a>
+    <a href="courses.html" class="nav-link">Courses</a>
+    <a href="faculty.html" class="nav-link">Faculty</a>
+    <a href="results.html" class="nav-link">Results &amp; Achievements</a>
+    <a href="why-cube.html" class="nav-link">Why Choose Cube</a>
+    <a href="gallery.html" class="nav-link">Gallery</a>
+    <a href="contact.html" class="nav-link">Contact Us</a>
+    <div class="mobile-nav-cta">
+      <a href="demo-class.html" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> Book a Free Demo Class</a>
+      <a href="tel:+917600010106" class="btn btn-outline"><i class="fa-solid fa-phone"></i> Call +91 76000 10106</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="hero-badge">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>South Bopal, Ahmedabad · Trusted Since 2009</span>
+          </div>
+          <h1 class="hero-title">Build Your Future. <span>Master Your Goals.</span></h1>
+          <p class="hero-description">
+            100% offline, face-to-face classroom coaching for Class IX–XII Science, JEE, NEET, and GUJCET. Small batches of maximum 25–27 students ensure personal attention, disciplined mentoring, and genuine conceptual clarity.
+          </p>
+          <div class="hero-actions">
+            <a href="demo-class.html" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-calendar-check"></i> Book a Free Demo Class
+            </a>
+            <a href="courses.html" class="btn btn-outline-light btn-lg">
+              Explore Our Courses <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="hero-trust-row">
+            <div class="hero-trust-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>100% Offline Classroom</span>
+            </div>
+            <div class="hero-trust-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Max 25–27 Students / Batch</span>
+            </div>
+            <div class="hero-trust-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>English &amp; Hindi Teaching</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <div class="hero-image-card">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9lcXmZjnbOKVLX6VCnm2IfmghCYmRtqZ_5_gwQGiT8wxnUYGS6V3wLrVmQRz-DCpct9z0Q-aVtPsmxGlxnR03Ky9E1QVH6uTEtHjMg2Mz39UXSfZR6xC19WjnRoWevDXFWL91tfBqEuEsHcF1DzPhXrJJ20xsta3Rxk1TNibyWVZsBbJINioWWdEo9pAikSb2_kZSmoiwSsj_GgKTtNnQyQeySFUzn01FaNR0z_9ZS75qu8XjwE_z" alt="Cube Tutorials offline classroom teaching session in South Bopal, Ahmedabad" loading="eager" data-stitch-original-src="9ba8b593d9de065c===assets/images/hero_classroom.jpg">
+          </div>
+          <div class="hero-floating-card">
+            <div class="hero-floating-icon">
+              <i class="fa-solid fa-chalkboard-user"></i>
+            </div>
+            <div>
+              <strong>Zero Recorded Shortcuts</strong>
+              <span>Live in-person doubt solving &amp; weekly NTA-pattern testing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Institute Statistics Strip -->
+    <section class="stats-strip">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <div class="stat-icon"><i class="fa-solid fa-landmark"></i></div>
+            <div>
+              <div class="stat-value" data-counter="2009" data-start="1995">2009</div>
+              <div class="stat-label">Established in South Bopal</div>
+            </div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+            <div>
+              <div class="stat-value">25–27</div>
+              <div class="stat-label">Max Students Per Batch</div>
+            </div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-icon"><i class="fa-solid fa-school"></i></div>
+            <div>
+              <div class="stat-value" data-counter="100" data-suffix="%">100%</div>
+              <div class="stat-label">Offline Face-to-Face Teaching</div>
+            </div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
+            <div>
+              <div class="stat-value" data-counter="22" data-suffix="+ Yrs">22+ Yrs</div>
+              <div class="stat-label">Senior Faculty Experience</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Cube Tutorials Introduction -->
+    <section class="section bg-white">
+      <div class="container split-grid">
+        <div class="editorial-image-wrap reveal">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPt51vg59nSaA3yC737AJCPf6kzbMzSVfR__qRLoqx_k5vRXY184_ng_U2ttcz6IIKJxzikFZsBkcIW9IE0xEDJRqFSP5N41D7H59UvkbT3bcw12AvjIcmj-ede6AO4DucKqlMgr6kRtNfvk51RqGcRJ27aywAhgHXOWU1J2_Hm9a5xeoEmk4jqwHkn0FmfhWuRr-HeY9PUJd8xzv1K07Th5MDDTXg6KvObh6ZNA9nV3RHnhSQS4lf" alt="Personal mentoring and small-batch attention at Cube Tutorials" loading="lazy" data-stitch-original-src="e267899f85483c8a===assets/images/about_mentoring.jpg">
+        </div>
+        <div class="reveal">
+          <span class="eyebrow">About Cube Tutorials</span>
+          <h2 class="section-title">Disciplined In-Person Coaching Built on Personal Accountability</h2>
+          <p class="section-subtitle" style="margin-bottom: 18px;">
+            Founded in 2009 by <strong>Mr. Amit Shah</strong>, Cube Tutorials serves students across South Bopal, Bopal, and Shela with a singular commitment: every student deserves live, face-to-face instruction from subject specialists who know them by name.
+          </p>
+          <ul class="check-list">
+            <li><i class="fa-solid fa-check-circle"></i> <span><strong>Vision:</strong> To provide disciplined in-person coaching and become a trusted institute for JEE and NEET preparation.</span></li>
+            <li><i class="fa-solid fa-check-circle"></i> <span><strong>Mission:</strong> To provide quality education, mentorship, and personal attention that build students&#39; confidence and academic excellence.</span></li>
+            <li><i class="fa-solid fa-check-circle"></i> <span><strong>Bilingual Clarity:</strong> Concepts explained clearly in a balanced English and Hindi mix so no student feels left behind.</span></li>
+          </ul>
+          <a href="about.html" class="btn btn-secondary">
+            Read Our Story <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Courses -->
+    <section class="section bg-page">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Academic Programmes</span>
+          <h2 class="section-title">Focused Courses for School &amp; Competitive Excellence</h2>
+          <p class="section-subtitle">Structured offline batches tailored for Gujarat Board, CBSE, JEE, NEET, and GUJCET aspirants.</p>
+        </div>
+
+        <div class="grid-3">
+          <!-- Course 1 -->
+          <article class="card course-card reveal">
+            <div class="course-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwGs88Jvh6LKnHlWbXLAAgRPXxVI1YgSPhvwaR_POzxpUUtlbnE2CDsFdN8BNu6MSMlN9ArxUPkd6WQQwmDPn0-tCiA7r1eMn96p7vaFne3DuUFDHNORMvXMuMR7kBZUiKu4fYhzvIYzHw6tBIVXTrMd9oLAdEgRX4pDmcF5RKRYfQhZEv4YvITdEkyw2nSHU-edC0zrdX8qtCP10pMYYbCLrdE_54FfkPiFOYR6rxUojsqHoXMnWX8D5Z" alt="Class IX-X Foundation Coaching" loading="lazy" data-stitch-original-src="6f0f27a294a8b937===assets/images/course_foundation.jpg">
+              <span class="course-tag">Class IX – X</span>
+            </div>
+            <div class="course-content">
+              <h3 class="course-title">Class IX–X Foundation</h3>
+              <p class="text-muted">Strong Science &amp; Mathematics fundamentals with early JEE/NEET orientation, NTSE, and Olympiad preparation.</p>
+              <div class="course-meta">
+                <span class="pill">Science &amp; Maths</span>
+                <span class="pill">Olympiads</span>
+              </div>
+              <div class="course-fee-note">Contact us for current fees and batch details.</div>
+              <div class="course-actions">
+                <a href="demo-class.html?course=Foundation" class="btn btn-primary btn-sm">Free Demo</a>
+                <a href="courses.html?category=foundation" class="btn btn-outline btn-sm">Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 2 -->
+          <article class="card course-card reveal">
+            <div class="course-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQ3XRnhcqRuI3A1JwhA1eTFLRt_efppj7QQsgRcbRZKMzBbnn7ZMVBMRAY4pdn2IkKnALrIvTfCzAGc1EocOUAOKpbFm7fMPmhEQzx7CBqZkMQhCN-U_DHrJOF0rituDtaDYh2q6u7JzogBNKJM9NZsSR8CT9YJ3N9crKPTSWef3Zn3vwQKN29ca3-Y5NoVbo3lcb2rFuH4fC91PPe9X5BkBgFOTRnPrVrK89GVnh3N-Aw36Vju-H3O3K_6g" alt="Class XI-XII Science Coaching" loading="lazy" data-stitch-original-src="79507fbfa08d074f===assets/images/course_competitive.jpg">
+              <span class="course-tag">Class XI – XII</span>
+            </div>
+            <div class="course-content">
+              <h3 class="course-title">Class XI–XII Science (PCM / PCB)</h3>
+              <p class="text-muted">Comprehensive Gujarat Board &amp; CBSE coaching aligned with GUJCET, weekly tests, and personal mentoring.</p>
+              <div class="course-meta">
+                <span class="pill">GSEB &amp; CBSE</span>
+                <span class="pill">PCM / PCB</span>
+              </div>
+              <div class="course-fee-note">Contact us for current fees and batch details.</div>
+              <div class="course-actions">
+                <a href="demo-class.html?course=Class%20XI-XII" class="btn btn-primary btn-sm">Free Demo</a>
+                <a href="courses.html?category=science" class="btn btn-outline btn-sm">Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 3 -->
+          <article class="card course-card reveal">
+            <div class="course-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9lcXmZjnbOKVLX6VCnm2IfmghCYmRtqZ_5_gwQGiT8wxnUYGS6V3wLrVmQRz-DCpct9z0Q-aVtPsmxGlxnR03Ky9E1QVH6uTEtHjMg2Mz39UXSfZR6xC19WjnRoWevDXFWL91tfBqEuEsHcF1DzPhXrJJ20xsta3Rxk1TNibyWVZsBbJINioWWdEo9pAikSb2_kZSmoiwSsj_GgKTtNnQyQeySFUzn01FaNR0z_9ZS75qu8XjwE_z" alt="JEE Main and Advanced Coaching" loading="lazy" data-stitch-original-src="9ba8b593d9de065c===assets/images/hero_classroom.jpg">
+              <span class="course-tag">Engineering</span>
+            </div>
+            <div class="course-content">
+              <h3 class="course-title">JEE Main &amp; Advanced</h3>
+              <p class="text-muted">In-depth Physics, Chemistry, and Mathematics with daily practice problems, full-length mock tests, and doubt solving.</p>
+              <div class="course-meta">
+                <span class="pill">Physics</span>
+                <span class="pill">Chemistry</span>
+                <span class="pill">Maths</span>
+              </div>
+              <div class="course-fee-note">Contact us for current fees and batch details.</div>
+              <div class="course-actions">
+                <a href="demo-class.html?course=JEE" class="btn btn-primary btn-sm">Free Demo</a>
+                <a href="courses.html?category=jee" class="btn btn-outline btn-sm">Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 4 -->
+          <article class="card course-card reveal">
+            <div class="course-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPt51vg59nSaA3yC737AJCPf6kzbMzSVfR__qRLoqx_k5vRXY184_ng_U2ttcz6IIKJxzikFZsBkcIW9IE0xEDJRqFSP5N41D7H59UvkbT3bcw12AvjIcmj-ede6AO4DucKqlMgr6kRtNfvk51RqGcRJ27aywAhgHXOWU1J2_Hm9a5xeoEmk4jqwHkn0FmfhWuRr-HeY9PUJd8xzv1K07Th5MDDTXg6KvObh6ZNA9nV3RHnhSQS4lf" alt="NEET Medical Entrance Coaching" loading="lazy" data-stitch-original-src="e267899f85483c8a===assets/images/about_mentoring.jpg">
+              <span class="course-tag">Medical</span>
+            </div>
+            <div class="course-content">
+              <h3 class="course-title">NEET Preparation</h3>
+              <p class="text-muted">NCERT-focused Physics, Chemistry, and Biology with previous-year question analysis and NTA-pattern mock tests.</p>
+              <div class="course-meta">
+                <span class="pill">NCERT Focus</span>
+                <span class="pill">Biology</span>
+              </div>
+              <div class="course-fee-note">Contact us for current fees and batch details.</div>
+              <div class="course-actions">
+                <a href="demo-class.html?course=NEET" class="btn btn-primary btn-sm">Free Demo</a>
+                <a href="courses.html?category=neet" class="btn btn-outline btn-sm">Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 5 -->
+          <article class="card course-card reveal">
+            <div class="course-media">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgFCxbLXwLjRt7bQhf_TalVx3TmkTLdTWYnqXk1MVYdbvP3WqEH9GyAhX_Pz7S5JniGapD67-NXTFzYpq2SzwNuADCbwjcjyRtFExRQwA4815SXrqIAFklLOQo66WQuIPPKl3egU4xgcPyn3Juytrxsjp8uj1GGgXWPGOkq4tlAUsabxZHNquWxHfbkIQJguCAarR3csyHFEPOF8hXOctT-r97DQssQHILm_cE9tqB0TpGDgfLqULQ" alt="GUJCET Coaching in South Bopal" loading="lazy" data-stitch-original-src="0cafd3e1159ab317===assets/images/campus_interior.jpg">
+              <span class="course-tag">State Entrance</span>
+            </div>
+            <div class="course-content">
+              <h3 class="course-title">GUJCET Preparation</h3>
+              <p class="text-muted">Targeted GUJCET pattern practice, chapter-wise preparation, board-aligned learning, and timed mock tests.</p>
+              <div class="course-meta">
+                <span class="pill">Board Aligned</span>
+                <span class="pill">Mock Tests</span>
+              </div>
+              <div class="course-fee-note">Contact us for current fees and batch details.</div>
+              <div class="course-actions">
+                <a href="demo-class.html?course=GUJCET" class="btn btn-primary btn-sm">Free Demo</a>
+                <a href="courses.html?category=gujcet" class="btn btn-outline btn-sm">Details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="text-center" style="margin-top: 40px;">
+          <a href="courses.html" class="btn btn-secondary">View All Courses &amp; Syllabus Details <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Cube Tutorials -->
+    <section class="section bg-white">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">The Cube Advantage</span>
+          <h2 class="section-title">Why Parents &amp; Students Trust Cube Tutorials</h2>
+          <p class="section-subtitle">Every element of our classroom system is designed to turn daily effort into measurable academic progress.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card feature-card reveal">
+            <div class="feature-icon"><i class="fa-solid fa-chalkboard"></i></div>
+            <h3>100% Offline Learning</h3>
+            <p>Live, in-person classes build real exam temperament, instant doubt resolution, and genuine classroom accountability.</p>
+          </div>
+          <div class="card feature-card reveal">
+            <div class="feature-icon"><i class="fa-solid fa-user-group"></i></div>
+            <h3>25–27 Students Per Batch</h3>
+            <p>Strictly capped batch sizes ensure every student sits close to the board and receives individual mentor attention.</p>
+          </div>
+          <div class="card feature-card reveal">
+            <div class="feature-icon"><i class="fa-solid fa-file-pen"></i></div>
+            <h3>Weekly NTA-Pattern Tests</h3>
+            <p>Regular weekly testing with same-day test analysis identifies conceptual gaps early and builds speed and accuracy.</p>
+          </div>
+          <div class="card feature-card reveal">
+            <div class="feature-icon"><i class="fa-solid fa-list-check"></i></div>
+            <h3>Daily Practice Problems</h3>
+            <p>Structured chapter-wise DPPs reinforce classroom concepts every single day without overwhelming students.</p>
+          </div>
+          <div class="card feature-card reveal">
+            <div class="feature-icon"><i class="fa-solid fa-user-graduate"></i></div>
+            <h3>Subject Specialists</h3>
+            <p>Dedicated Heads of Department for Physics, Chemistry, Mathematics, and Biology with 9 to 22+ years of experience.</p>
+          </div>
+          <div class="card feature-card reveal">
+            <div class="feature-icon"><i class="fa-solid fa-comments"></i></div>
+            <h3>English &amp; Hindi Teaching</h3>
+            <p>Clear bilingual explanations help students from both CBSE and Gujarat Board backgrounds grasp complex ideas effortlessly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet Our Expert Faculty -->
+    <section class="section bg-light-blue">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Expert Faculty</span>
+          <h2 class="section-title">Great Results Start With Great Teachers</h2>
+          <p class="section-subtitle">Learn directly from seasoned subject heads who mentor students personally throughout their academic journey.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card faculty-card reveal">
+            <div class="faculty-avatar">AG</div>
+            <span class="faculty-subject">Physics</span>
+            <h3 class="faculty-name">Abhishek Goyal</h3>
+            <div class="faculty-role">Head of Physics</div>
+            <p class="faculty-meta">10+ Years Experience · M.Sc Physics · JEE Advanced Preparation</p>
+          </article>
+
+          <article class="card faculty-card reveal">
+            <div class="faculty-avatar">RS</div>
+            <span class="faculty-subject">Chemistry</span>
+            <h3 class="faculty-name">Rajkumar Sachanandani</h3>
+            <div class="faculty-role">Head of Chemistry</div>
+            <p class="faculty-meta">9+ Years Experience · M.Sc, B.Ed · NEET &amp; GUJCET Preparation</p>
+          </article>
+
+          <article class="card faculty-card reveal">
+            <div class="faculty-avatar">AS</div>
+            <span class="faculty-subject">Mathematics</span>
+            <h3 class="faculty-name">Mrs. Ami Shah</h3>
+            <div class="faculty-role">Head of Mathematics</div>
+            <p class="faculty-meta">22+ Years Experience · Senior Mathematics Mentor</p>
+          </article>
+
+          <article class="card faculty-card reveal">
+            <div class="faculty-avatar">WH</div>
+            <span class="faculty-subject">Biology</span>
+            <h3 class="faculty-name">Dr. Wasim Hakim</h3>
+            <div class="faculty-role">Head of Biology</div>
+            <p class="faculty-meta">10+ Years Experience · M.Sc · NCERT-Focused Preparation</p>
+          </article>
+        </div>
+
+        <div class="text-center" style="margin-top: 36px;">
+          <a href="faculty.html" class="btn btn-secondary">Meet Our Full Faculty Team <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaching Methodology -->
+    <section class="section bg-navy">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Teaching Methodology</span>
+          <h2 class="section-title">A Proven 4-Step Academic Cycle</h2>
+          <p class="section-subtitle">Consistent daily structure designed to eliminate last-minute exam anxiety.</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="card reveal" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.12);padding:26px;">
+            <span class="eyebrow" style="margin-bottom:12px;">Step 01</span>
+            <h3 style="margin-bottom:8px;">Concept Mastery</h3>
+            <p style="color:rgba(255,255,255,0.78);font-size:0.92rem;">Interactive offline lectures starting from NCERT fundamentals and building up to competitive problem-solving.</p>
+          </div>
+          <div class="card reveal" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.12);padding:26px;">
+            <span class="eyebrow" style="margin-bottom:12px;">Step 02</span>
+            <h3 style="margin-bottom:8px;">Daily Practice (DPPs)</h3>
+            <p style="color:rgba(255,255,255,0.78);font-size:0.92rem;">Targeted daily practice problems assigned after each class to strengthen speed and application.</p>
+          </div>
+          <div class="card reveal" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.12);padding:26px;">
+            <span class="eyebrow" style="margin-bottom:12px;">Step 03</span>
+            <h3 style="margin-bottom:8px;">Weekly Testing</h3>
+            <p style="color:rgba(255,255,255,0.78);font-size:0.92rem;">Regular board-aligned and NTA-pattern mock exams to build real exam-hall temperament.</p>
+          </div>
+          <div class="card reveal" style="background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.12);padding:26px;">
+            <span class="eyebrow" style="margin-bottom:12px;">Step 04</span>
+            <h3 style="margin-bottom:8px;">Same-Day Analysis</h3>
+            <p style="color:rgba(255,255,255,0.78);font-size:0.92rem;">Immediate test review and one-on-one mentor feedback so mistakes are corrected right away.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Student Success & Testimonials -->
+    <section class="section bg-white">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Student Reviews</span>
+          <h2 class="section-title">What Our Students Say</h2>
+          <p class="section-subtitle">Verified student feedback shared publicly on Google Reviews.</p>
+        </div>
+
+        <div class="grid-3" id="testimonialTrack">
+          <article class="card testimonial-card reveal">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-quote">&#34;The faculty are experienced and genuinely knowledgeable. They give personal attention to every student, and each has a way of teaching that makes learning effective and enjoyable.&#34;</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-badge">BS</div>
+              <div>
+                <div class="author-name">Brijkishor Sharma</div>
+                <div class="author-source">Google Review</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card testimonial-card reveal">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-quote">&#34;A really great institute. I had an excellent experience at Cube for my Class 11 and 12, a strong environment and great guidance throughout.&#34;</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-badge">AR</div>
+              <div>
+                <div class="author-name">Abhishek Rupala</div>
+                <div class="author-source">Google Review</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card testimonial-card reveal">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-quote">&#34;All faculties are experienced and knowledgeable. They make difficult topics easy to understand and track every student closely.&#34;</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-badge">PJ</div>
+              <div>
+                <div class="author-name">Pranjal Joshi</div>
+                <div class="author-source">Google Review</div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="text-center" style="margin-top: 32px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+          <a href="results.html" class="btn btn-outline">View Achievements &amp; Reviews</a>
+          <a href="https://www.google.com/search?q=Cube+Tutorials+South+Bopal+Ahmedabad+reviews" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <i class="fa-brands fa-google"></i> Read Reviews on Google
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section bg-page">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Frequently Asked Questions</span>
+          <h2 class="section-title">Common Questions From Parents &amp; Students</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>Which courses does Cube Tutorials offer?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                We offer Class IX–X Foundation, Class XI–XII Science (PCM and PCB for Gujarat Board and CBSE), JEE Main &amp; Advanced, NEET Preparation, and GUJCET coaching — all conducted 100% offline in South Bopal, Ahmedabad.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you offer online or recorded classes?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                No. Cube Tutorials is 100% offline and face-to-face. We believe live classroom teaching provides instant doubt resolution, genuine accountability, and the focused exam temperament that recorded lectures cannot replace.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>What is the maximum batch size?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Every batch is strictly limited to a maximum of 25 to 27 students so that our faculty can track every student&#39;s classwork, test scores, and doubts personally.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>How can I book a Free Demo Class or check fee details?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                You can request a free demo class online via our <a href="demo-class.html" style="color:var(--accent-orange);font-weight:600;">Demo Class page</a>, call us at +91 76000 10106, or visit our South Bopal campus during opening hours for current batch timings and fee details.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="section bg-white">
+      <div class="container split-grid">
+        <div class="reveal">
+          <span class="eyebrow">Visit Our Campus</span>
+          <h2 class="section-title">Conveniently Located in South Bopal, Ahmedabad</h2>
+          <p class="section-subtitle" style="margin-bottom: 24px;">Easy access for students from South Bopal, Bopal, and Shela.</p>
+
+          <div class="check-list">
+            <li><i class="fa-solid fa-location-dot"></i> <span><strong>Address:</strong> 202 Sun South Trade, Opposite Bopal Police Station, South Bopal, Ahmedabad, Gujarat – 380058</span></li>
+            <li><i class="fa-solid fa-phone"></i> <span><strong>Phone / WhatsApp:</strong> <a href="tel:+917600010106" style="color:var(--navy-primary);font-weight:600;">+91 76000 10106</a></span></li>
+            <li><i class="fa-solid fa-envelope"></i> <span><strong>Email:</strong> <a href="mailto:cubeeducation@gmail.com" style="color:var(--navy-primary);font-weight:600;">cubeeducation@gmail.com</a></span></li>
+            <li><i class="fa-regular fa-clock"></i> <span><strong>Opening Hours:</strong> Mon–Sat: 12 PM – 8 PM | Sun: 10 AM – 2 PM</span></li>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Cube+Tutorials+202+Sun+South+Trade+South+Bopal+Ahmedabad" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <i class="fa-solid fa-diamond-turn-right"></i> Get Directions
+            </a>
+            <a href="contact.html" class="btn btn-outline">Contact Page</a>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <iframe class="map-frame" title="Cube Tutorials South Bopal Location Map" src="https://www.google.com/maps?q=Cube+Tutorials+202+Sun+South+Trade+South+Bopal+Ahmedabad&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="section-sm bg-page">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <h2>Experience Our Classroom Before You Decide</h2>
+            <p>Attend a free offline demo session in South Bopal and meet our subject specialists in person.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="demo-class.html" class="btn btn-primary btn-lg">Book Free Demo Class</a>
+            <a href="tel:+917600010106" class="btn btn-outline-light btn-lg"><i class="fa-solid fa-phone"></i> +91 76000 10106</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" aria-label="Cube Tutorials Home">
+            <span class="brand-logo-badge">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAHofPRzXFAU7w5ml0lZOUVOt7WRjUs6AhyH5VscmxBYlGyORvEZsao99fL7xiFxnS8R0OU89qKj11hW1hm2Ac5x3jmzn5QbEMfn87h8PKgUiWuukletUfn1QerU0kaAFfn8rYTCI0X3d5hamhIetd1JZoNliSu7ky2qnsBsfx8GDhVABixIP3kqyR97BzOut-sK7xubFILrMcOURwyapT9M5WY5fwe91Khn2HEqDa4dMyz_VmVc1LD5tY" alt="Cube Tutorials Logo" class="brand-logo-img" data-stitch-original-src="bd194714e0d97ea3===uploads/image-88120c.png">
+            </span>
+          </a>
+          <p>Ahmedabad&#39;s 100% offline coaching institute for JEE, NEET, GUJCET, and Class IX–XII Science. Small batches of 25–27 students with dedicated subject heads.</p>
+          <a href="demo-class.html" class="btn btn-primary btn-sm">Book a Free Demo Class</a>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="results.html">Results &amp; Reviews</a></li>
+            <li><a href="why-cube.html">Why Choose Cube</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Our Courses</h4>
+          <ul class="footer-links">
+            <li><a href="courses.html?category=foundation">Class IX–X Foundation</a></li>
+            <li><a href="courses.html?category=science">Class XI–XII Science</a></li>
+            <li><a href="courses.html?category=jee">JEE Main &amp; Advanced</a></li>
+            <li><a href="courses.html?category=neet">NEET Preparation</a></li>
+            <li><a href="courses.html?category=gujcet">GUJCET Preparation</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact &amp; Timings</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>202 Sun South Trade, Opposite Bopal Police Station, South Bopal, Ahmedabad, Gujarat – 380058</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+917600010106">+91 76000 10106</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-brands fa-whatsapp"></i>
+            <a href="https://wa.me/917600010106?text=Hello%20Cube%20Tutorials" target="_blank" rel="noopener noreferrer">WhatsApp: +91 76000 10106</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:cubeeducation@gmail.com">cubeeducation@gmail.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-regular fa-clock"></i>
+            <span>Mon–Sat: 12 PM – 8 PM<br>Sun: 10 AM – 2 PM</span>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Cube+Tutorials+202+Sun+South+Trade+South+Bopal+Ahmedabad" target="_blank" rel="noopener noreferrer" style="color:var(--accent-orange);font-size:0.88rem;font-weight:600;">
+            Get Google Maps Directions <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2009–2026 Cube Tutorials, South Bopal, Ahmedabad. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#" data-legal="privacy">Privacy Policy</a>
+          <a href="#" data-legal="terms">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Legal Modal -->
+  <div class="modal-backdrop" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="closeLegalModal" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      <h3 id="legalModalTitle" style="margin-bottom: 14px;"></h3>
+      <div id="legalModalBody" style="color:var(--text-muted);font-size:0.95rem;line-height:1.7;"></div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/917600010106?text=Hello%20Cube%20Tutorials" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat with Cube Tutorials on WhatsApp">
+    <span class="whatsapp-tooltip">Chat with us</span>
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Scripts -->
+  <script data-stitch-original-src="97a5ee037940dbc8===js/navigation.js">/**
+ * Cube Tutorials — Navigation & Header Interactions
+ */
+document.addEventListener('DOMContentLoaded', () => {
+  const header = document.querySelector('.site-header');
+  const hamburger = document.getElementById('hamburgerBtn');
+  const mobileNav = document.getElementById('mobileNav');
+  const backToTop = document.getElementById('backToTop');
+
+  // Sticky header shadow + Back to top visibility
+  const handleScroll = () => {
+    const scrollY = window.scrollY || window.pageYOffset;
+    if (header) {
+      header.classList.toggle('scrolled', scrollY > 12);
+    }
+    if (backToTop) {
+      backToTop.classList.toggle('visible', scrollY > 360);
+    }
+  };
+
+  window.addEventListener('scroll', handleScroll, { passive: true });
+  handleScroll();
+
+  // Mobile Hamburger Menu
+  if (hamburger && mobileNav) {
+    hamburger.addEventListener('click', () => {
+      const isOpen = mobileNav.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', String(isOpen));
+      hamburger.innerHTML = isOpen
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+
+    // Close mobile menu when a link is clicked
+    mobileNav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        hamburger.innerHTML = '<i class="fa-solid fa-bars"></i>';
+        document.body.style.overflow = '';
+      });
+    });
+  }
+
+  // Active Navigation Highlighting based on current filename
+  const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('.nav-link').forEach((link) => {
+    const href = link.getAttribute('href');
+    if (href === currentPath || (currentPath === '' && href === 'index.html')) {
+      link.classList.add('active');
+    } else {
+      link.classList.remove('active');
+    }
+  });
+
+  // Back to Top click
+  if (backToTop) {
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+});
+</script>
+  <script data-stitch-original-src="f29e49054fc23286===js/main.js">/**
+ * Cube Tutorials — Core UI Interactions
+ * Scroll Reveal, Counters, FAQ Accordion, Testimonials Slider & Legal Modal
+ */
+document.addEventListener('DOMContentLoaded', () => {
+  // 1. Scroll Reveal Animations
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && revealEls.length > 0) {
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+    );
+    revealEls.forEach((el) => revealObserver.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add('revealed'));
+  }
+
+  // 2. Animated Counters for Factual Stats
+  const counterEls = document.querySelectorAll('[data-counter]');
+  if ('IntersectionObserver' in window && counterEls.length > 0) {
+    const counterObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          const target = parseInt(el.dataset.counter, 10);
+          const prefix = el.dataset.prefix || '';
+          const suffix = el.dataset.suffix || '';
+          const start = el.dataset.start ? parseInt(el.dataset.start, 10) : 0;
+          const duration = 900;
+          const startTime = performance.now();
+
+          const step = (now) => {
+            const progress = Math.min((now - startTime) / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            const current = Math.round(start + (target - start) * eased);
+            el.textContent = `${prefix}${current}${suffix}`;
+            if (progress < 1) {
+              requestAnimationFrame(step);
+            }
+          };
+
+          requestAnimationFrame(step);
+          counterObserver.unobserve(el);
+        });
+      },
+      { threshold: 0.3 }
+    );
+    counterEls.forEach((el) => counterObserver.observe(el));
+  }
+
+  // 3. FAQ Accordion
+  const faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach((item) => {
+    const btn = item.querySelector('.faq-question');
+    const answer = item.querySelector('.faq-answer');
+    if (!btn || !answer) return;
+
+    btn.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+
+      // Close other items
+      faqItems.forEach((other) => {
+        if (other !== item && other.classList.contains('open')) {
+          other.classList.remove('open');
+          const otherAns = other.querySelector('.faq-answer');
+          const otherBtn = other.querySelector('.faq-question');
+          if (otherAns) otherAns.style.maxHeight = null;
+          if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      item.classList.toggle('open', !isOpen);
+      btn.setAttribute('aria-expanded', String(!isOpen));
+      answer.style.maxHeight = !isOpen ? `${answer.scrollHeight}px` : null;
+    });
+  });
+
+  // 4. Testimonials Slider Controls (Mobile / Carousel mode)
+  const sliderTrack = document.getElementById('testimonialTrack');
+  const prevTestimonial = document.getElementById('prevTestimonial');
+  const nextTestimonial = document.getElementById('nextTestimonial');
+  if (sliderTrack && prevTestimonial && nextTestimonial) {
+    const cards = Array.from(sliderTrack.children);
+    let activeIndex = 0;
+
+    const updateHighlight = () => {
+      cards.forEach((card, idx) => {
+        card.style.borderColor = idx === activeIndex ? 'var(--accent-orange)' : 'var(--border-subtle)';
+      });
+    };
+
+    prevTestimonial.addEventListener('click', () => {
+      activeIndex = (activeIndex - 1 + cards.length) % cards.length;
+      updateHighlight();
+    });
+
+    nextTestimonial.addEventListener('click', () => {
+      activeIndex = (activeIndex + 1) % cards.length;
+      updateHighlight();
+    });
+  }
+
+  // 5. Privacy Policy & Terms Modal
+  const legalModal = document.getElementById('legalModal');
+  const legalTitle = document.getElementById('legalModalTitle');
+  const legalBody = document.getElementById('legalModalBody');
+  const closeLegalModal = document.getElementById('closeLegalModal');
+
+  const legalContent = {
+    privacy: {
+      title: 'Privacy Policy — Cube Tutorials',
+      body: `<p style="margin-bottom:12px;">Cube Tutorials respects the privacy of students and parents visiting our website.</p>
+             <p style="margin-bottom:12px;">This static informational website does not store your form submissions on a backend server or database. When you submit a Demo Class or Contact enquiry, your entered details are formatted into a direct WhatsApp message to our official admissions number (+91 76000 10106) so our team can respond to you personally.</p>
+             <p>For any questions regarding student data or admissions, please email <a href="mailto:cubeeducation@gmail.com" style="color:var(--accent-orange);font-weight:600;">cubeeducation@gmail.com</a> or visit 202 Sun South Trade, South Bopal, Ahmedabad – 380058.</p>`
+    },
+    terms: {
+      title: 'Terms & Conditions — Cube Tutorials',
+      body: `<p style="margin-bottom:12px;">All academic programmes at Cube Tutorials are conducted 100% offline in small batches (maximum 25–27 students) at our South Bopal, Ahmedabad campus.</p>
+             <p style="margin-bottom:12px;">Submitting an online Free Demo Class request initiates an enquiry via WhatsApp and does not automatically confirm seat allocation. Batch timings, fee structures, and demo schedules are confirmed directly by Cube Tutorials management.</p>
+             <p>Historical results or student reviews displayed on this website are presented for informational context only and do not guarantee specific exam ranks.</p>`
+    }
+  };
+
+  document.querySelectorAll('[data-legal]').forEach((trigger) => {
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      const key = trigger.dataset.legal;
+      if (legalModal && legalContent[key]) {
+        legalTitle.textContent = legalContent[key].title;
+        legalBody.innerHTML = legalContent[key].body;
+        legalModal.classList.add('open');
+      }
+    });
+  });
+
+  if (closeLegalModal && legalModal) {
+    closeLegalModal.addEventListener('click', () => legalModal.classList.remove('open'));
+    legalModal.addEventListener('click', (e) => {
+      if (e.target === legalModal) legalModal.classList.remove('open');
+    });
+  }
+});
+</script>
+
+
+</body></html>
